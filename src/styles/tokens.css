@@ -1,0 +1,75 @@
+/* Tokens de diseño: propuesta v1 de identidad visual. */
+:root {
+  --color-primario-50: #EEF5F2;
+  --color-primario-100: #D6E8E0;
+  --color-primario-200: #ADD0C1;
+  --color-primario-400: #4E8C77;
+  --color-primario-500: #2E7360;
+  --color-primario-600: #246650;
+  --color-primario-700: #1F5C4A;
+  --color-primario-800: #184939;
+  --color-primario-900: #10342A;
+  --color-papel: #F5F7F4;
+  --color-superficie: #FFFFFF;
+  --color-texto: #26302C;
+  --color-texto-secundario: #5E6B66;
+  --color-linea: #D3DBD6;
+  --color-borde-campo: #8A9792;
+  --color-tinta-sello: #3F37C9;
+  --color-tinta-sello-fondo: #EEEDFC;
+  --color-aviso: #8A4708;
+  --color-aviso-fondo: #FBEBD3;
+  --color-error: #B3261E;
+  --color-error-fondo: #FBE6E3;
+  --color-info: #2D4F73;
+  --color-info-fondo: #E3ECF5;
+  --estatus-nueva-texto: #4A5652;
+  --estatus-nueva-fondo: #ECEFED;
+  --estatus-en-proceso-texto: #1F5C4A;
+  --estatus-en-proceso-fondo: #DDEDE6;
+  --estatus-requiere-informacion-texto: #8A4708;
+  --estatus-requiere-informacion-fondo: #FBEBD3;
+  --estatus-en-revision-texto: #2D4F73;
+  --estatus-en-revision-fondo: #E3ECF5;
+  --estatus-presentada-texto: #3F37C9;
+  --estatus-presentada-fondo: #EEEDFC;
+  --estatus-cancelacion-solicitada-texto: #9A2A1F;
+  --estatus-cancelacion-solicitada-fondo: #FBE6E3;
+  --estatus-cancelada-texto: #5E6B66;
+  --estatus-cancelada-fondo: #E7EBE9;
+  --semaforo-a-tiempo: #2E7360;
+  --semaforo-proximo: #C9780F;
+  --semaforo-urgente: #B3261E;
+  --fuente-base: 'IBM Plex Sans', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --fuente-codigo: 'IBM Plex Mono', SFMono-Regular, Consolas, monospace;
+  --texto-xs: 12px;
+  --interlineado-xs: 16px;
+  --texto-sm: 14px;
+  --interlineado-sm: 20px;
+  --texto-md: 16px;
+  --interlineado-md: 24px;
+  --texto-lg: 20px;
+  --interlineado-lg: 28px;
+  --texto-xl: 24px;
+  --interlineado-xl: 32px;
+  --texto-2xl: 32px;
+  --interlineado-2xl: 40px;
+  --espacio-1: 4px;
+  --espacio-2: 8px;
+  --espacio-3: 12px;
+  --espacio-4: 16px;
+  --espacio-5: 24px;
+  --espacio-6: 32px;
+  --espacio-7: 48px;
+  --espacio-8: 64px;
+  --radio-control: 4px;
+  --radio-tarjeta: 8px;
+  --radio-etiqueta: 999px;
+  --foco: 0 0 0 3px rgba(63, 55, 201, 0.35);
+  --sombra-modal: 0 12px 32px rgba(16, 52, 42, 0.18);
+}
+
+/* Cifras: siempre con números tabulares para que las columnas de montos se alineen. */
+.cifra, td.monto { font-variant-numeric: tabular-nums; text-align: right; }
+/* Códigos que se copian o comparan: folios, UUID, líneas de captura. */
+.codigo { font-family: var(--fuente-codigo); letter-spacing: 0.02em; }
